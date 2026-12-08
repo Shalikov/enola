@@ -1,0 +1,357 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #E8E3DA;
+    color: #333;
+}
+
+
+.hero {
+    background-image: url('image.jpg'); 
+    
+    
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+    
+
+    height: 100vh; 
+    width: 100%;
+    
+    
+    display: flex;
+    flex-direction: column;
+    position: relative; 
+    padding: 40px 60px; 
+}
+
+
+.menu {
+    display: flex;
+    justify-content: space-between; 
+    width: 100%;
+    max-width: 900px; 
+    margin: 0 auto; 
+    padding-top: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #FFFFFF; 
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.menu a:hover {
+    opacity: 0.7;
+}
+
+
+.hero-content {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+    margin-top: -60px; 
+}
+
+
+.logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 12vw; 
+    font-weight: 400;
+    color: #FFFFFF; 
+    letter-spacing: 5px; 
+    line-height: 1;
+    margin-bottom: 20px; 
+    text-shadow: 0px 4px 15px rgba(0,0,0,0.1); 
+}
+
+
+.button-group {
+    display: flex;
+    gap: 10px; 
+    align-items: center;
+}
+
+
+.btn-main {
+    background-color: #3A3F31; 
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 20px; 
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #2A2E25;
+}
+
+
+.btn-arrow {
+    background-color: #3A3F31;
+    color: #FFFFFF;
+    border: none;
+    width: 36px;  
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.btn-arrow:hover {
+    background-color: #2A2E25;
+}
+
+
+.about-section {
+    background-color: #F2EFE9; 
+    width: 100%;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr; 
+    gap: 60px;
+    max-width: 1200px; 
+    margin: 0 auto;
+    align-items: start;
+}
+
+.about-title {
+    font-family: 'Playfair Display', serif; 
+    font-size: 38px; 
+    font-weight: 400;
+    color: #4A4A4A; 
+    line-height: 1.2; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+}
+
+
+.about-text-col p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #4A4A4A; 
+    line-height: 1.6; 
+}
+
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 40px 20px;
+    }
+    
+    .about-container {
+        grid-template-columns: 1fr; 
+        gap: 30px;
+    }
+
+    .about-title {
+        font-size: 28px;
+    }
+}
+
+
+.gallery-section {
+    background-color: #F2EFE9; 
+    padding-bottom: 100px; 
+    overflow: hidden;
+}
+
+.gallery-track {
+    display: flex;
+    gap: 20px;
+    padding: 0; 
+    overflow-x: auto; 
+    scrollbar-width: none;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.gallery-track::-webkit-scrollbar {
+    display: none;
+}
+
+.gallery-item {
+    flex: 0 0 250px; 
+    height: 380px; 
+    border-radius: 30px; 
+    overflow: hidden; 
+    background-color: #E0DCD5; 
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.4s ease; 
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.card-1{
+ flex: 0 0 200px;
+ height: 340px;
+ transform: translateX(-50px) rotate(-5deg);
+ opacity: 0.8;
+}
+
+.card-2{
+    flex: 0 0 220px;
+    height: 360px;
+    transform: rotate(-3deg) translateY(10px);
+    z-index: 0;
+}
+.card-3 {
+    flex: 0 0 320px; 
+    height: 440px;   
+    transform: scale(1.02); 
+    z-index: 2; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+}
+
+
+.card-4 {
+    flex: 0 0 220px;
+    height: 360px;
+    transform: rotate(3deg) translateY(10px); 
+    z-index: 1;
+}
+
+
+.card-5 {
+    flex: 0 0 200px;
+    height: 340px;
+    transform: translateX(50px) rotate(5deg); 
+    opacity: 0.8;
+}
+
+
+
+.gallery-item:hover {
+    transform: scale(1.05) rotate(0deg) translateY(0);
+    opacity: 1;
+    z-index: 10;
+}
+
+
+
+.site-footer {
+    background-color: #F2EFE9; 
+    padding: 60px 60px 40px 60px; 
+    border-top: 1px solid #E0DCD5; 
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 40px; 
+}
+
+/* Заголовок "Остались вопросы?" */
+.footer-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #4A4A4A;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+/* Блок с тремя колонками */
+.footer-info {
+    display: flex;
+    justify-content: space-between; 
+    width: 100%;
+    max-width: 900px; 
+}
+
+.footer-col {
+    flex: 1; 
+    text-align: center; 
+
+.footer-col a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: #4A4A4A;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: opacity 0.3s;
+    display: inline-block;
+}
+
+.footer-col a:hover {
+    opacity: 0.6;
+}
+
+a{
+    text-decoration: none;
+    color: #4A4A4A;
+}
+
+@media (max-width: 768px) {
+    .site-footer {
+        padding: 40px 20px 30px 20px;
+    }
+
+    .footer-title {
+        font-size: 24px;
+    }
+
+    .footer-info {
+        flex-direction: column; 
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-track {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    
+    .gallery-item {
+        flex: 0 0 180px; 
+        height: 260px;
+    }
+    
+    .card-3 {
+        flex: 0 0 220px;
+        height: 300px;
+    }
+    
+
+    .card-1 { transform: rotate(-5deg); }
+    .card-5 { transform: rotate(5deg); }
+}
+
+
